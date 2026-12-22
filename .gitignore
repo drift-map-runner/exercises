@@ -1,0 +1,5 @@
+# drift-map-runner/exercises
+target/
+.cache/
+Thumbs.db
+.pytest_cache/
